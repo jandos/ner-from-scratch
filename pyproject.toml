@@ -1,0 +1,11 @@
+[project]
+name = "crf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=2.16,<3",
+    "rich>=14.3.3",
+    "torch>=2.10.0",
+]
